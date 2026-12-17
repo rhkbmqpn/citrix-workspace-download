@@ -1,4 +1,4 @@
-# Citrix Workspace Download for Windows 10/11 — Setup Guide
+# Citrix Workspace Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-Latest-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,15 +52,15 @@ More Windows package notes: [2nogsd.com](https://2nogsd.com/citrix-workspace/).
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![Citrix Workspace Windows UI — citrix-workspace-apps.jpg](https://raw.githubusercontent.com/rhkbmqpn/citrix-workspace-guide/main/docs/images/citrix-workspace-apps.jpg)
+![Citrix Workspace Windows UI — citrix-workspace-apps.jpg](https://raw.githubusercontent.com/rhkbmqpn/citrix-workspace-download/main/docs/images/citrix-workspace-apps.jpg)
 
 *Citrix Workspace interface screenshot (citrix-workspace-apps.jpg).*
 
-![Citrix Workspace Windows UI — citrix-workspace-desktop-session.jpg](https://raw.githubusercontent.com/rhkbmqpn/citrix-workspace-guide/main/docs/images/citrix-workspace-desktop-session.jpg)
+![Citrix Workspace Windows UI — citrix-workspace-desktop-session.jpg](https://raw.githubusercontent.com/rhkbmqpn/citrix-workspace-download/main/docs/images/citrix-workspace-desktop-session.jpg)
 
 *Citrix Workspace interface screenshot (citrix-workspace-desktop-session.jpg).*
 
-![Citrix Workspace Windows UI — citrix-workspace-home.jpg](https://raw.githubusercontent.com/rhkbmqpn/citrix-workspace-guide/main/docs/images/citrix-workspace-home.jpg)
+![Citrix Workspace Windows UI — citrix-workspace-home.jpg](https://raw.githubusercontent.com/rhkbmqpn/citrix-workspace-download/main/docs/images/citrix-workspace-home.jpg)
 
 *Citrix Workspace interface screenshot (citrix-workspace-home.jpg).*
 
@@ -88,8 +88,8 @@ More Windows package notes: [2nogsd.com](https://2nogsd.com/citrix-workspace/).
 ## Useful Links
 
 - ⬇ **[Citrix Workspace download (this site)](https://2nogsd.com/citrix-workspace/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://rhkbmqpn.github.io/citrix-workspace-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/rhkbmqpn/citrix-workspace-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://rhkbmqpn.github.io/citrix-workspace-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/rhkbmqpn/citrix-workspace-download)** — This documentation repository
 
 ## Disclaimer
 
