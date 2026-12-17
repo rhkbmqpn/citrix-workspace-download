@@ -94,3 +94,4 @@ More Windows package notes: [2nogsd.com](https://2nogsd.com/citrix-workspace/).
 ## Disclaimer
 
 Trademarks belong to their respective owners. This page is an independent Windows setup guide and implies no endorsement. Prefer vendor checksums / signatures when the publisher provides them.
+
